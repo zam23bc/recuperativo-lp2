@@ -52,12 +52,12 @@ int main(){
 					break;
 					
 				default:
-					cout<<"opcion no disponible";
+					cout<<"opcion no disponible"<<endl;
 					break;
 			}
 				
 				
-	cout<<"desea continuar ingrese y en caso contrario ingresa Y: "<<endl;	
+	cout<<"si quiere repetir ingrese y si no ingrese Y: "<<endl;	
 	cin>> repetir;		
 				
 				
@@ -66,7 +66,7 @@ int main(){
 				
 		
 				
-}while(opc == 'y' || opc=='Y');
+}while(repetir == 'y' || repetir=='Y');
 
 	return 0;	
 }
